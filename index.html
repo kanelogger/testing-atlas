@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="用电影票、座位和订单的交互动画，逐步看懂软件测试术语。">
+  <title>软件测试放映室</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="art.js"></script>
+  <script defer src="lessons/foundations.js"></script>
+  <script defer src="lessons/quality.js"></script>
+  <script defer src="lessons/practice.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">跳到演示</a>
+  <header class="mast">
+    <div class="brand-block"><button id="menu-button" class="icon-btn mobile-only" aria-label="打开学习目录" aria-expanded="false"></button><a class="brand" href="#/lesson/unit" aria-label="软件测试放映室首页"><span id="brand-mark"></span>测试放映室</a></div>
+    <nav class="views" aria-label="主导航"><a id="learn-tab" href="#/lesson/unit">动画图鉴</a><a id="index-tab" href="#/index">术语索引</a></nav>
+    <button class="search-trigger" id="search-trigger" aria-label="搜索术语"><span data-icon="search"></span><span>搜索术语</span><kbd id="search-key">⌘ K</kbd></button>
+  </header>
+  <div class="layout">
+    <div id="scrim" aria-hidden="true" hidden></div>
+    <aside id="sidebar" aria-label="学习目录"><div class="side-head"><h2>学习目录</h2><span id="total-count"></span><button class="icon-btn mobile-only" id="close-menu" aria-label="关闭目录"></button></div><nav id="catalog" aria-label="分组课程"></nav><button id="sources" class="sources"><span data-icon="book"></span>内容与参考</button></aside>
+    <main id="content" tabindex="-1"></main>
+  </div>
+  <dialog id="search-dialog" aria-label="搜索术语"><form method="dialog" class="modal-head"><span data-icon="search"></span><input type="search" id="query" placeholder="搜索中文、英文或缩写…" aria-label="搜索中文、英文或缩写" autocomplete="off"><button class="icon-btn" aria-label="关闭搜索" data-icon="close"></button></form><div id="matches"></div></dialog>
+  <dialog id="sources-dialog" aria-labelledby="sources-title"><div class="source-title"><h2 id="sources-title">内容与参考</h2><form method="dialog"><button class="icon-btn" aria-label="关闭参考资料" data-icon="close"></button></form></div><p>影院的座位、订单与负载数值均用于演示。每个词可以单独学习，也可以沿目录对照阅读。</p><ul><li><a href="https://alperenkeles.com/posts/vocab-for-testing/" target="_blank" rel="noreferrer">Alperen Keles · A Better Vocabulary for Testing ↗</a></li><li>分类术语取自 Stratoflow 的软件测试类型参考图。</li><li><a href="https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf" target="_blank" rel="noreferrer">ISTQB · 测试基础术语 ↗</a></li><li><a href="https://byte-sized-algorithms.vercel.app/" target="_blank" rel="noreferrer">Algo Lab · 分步动画交互参考 ↗</a></li></ul></dialog>
+</body></html>
